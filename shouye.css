@@ -1,0 +1,94 @@
+*{
+    margin: auto;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+.main{
+    width: 1480px;
+    height: 1600px;
+    background-color: #53d3ec;
+    margin: auto; 
+
+}
+.logo{
+    width: 1480px;
+}
+
+.nav{
+    width: 1480px;
+    height: 60px; 
+    background-color: #134373; 
+}
+ul{
+    width: 1480px;
+    display: flex;
+    justify-content: center;
+}
+li a{
+    color: white;
+    text-decoration: none;
+}
+li{
+    width: 260px;
+    height: 60px;
+    line-height: 60px;
+    margin-right: 100px;
+    float: left;
+    text-align: center;
+    list-style: none;
+    color: white;  
+    
+}
+li:hover{
+    background-color: aquamarine;
+}
+.wenzi{
+    width:1480px;
+    height: 200px;
+    color: white;
+
+}
+.wenzi-left{
+    float: left;
+    width: 500px;
+    height: 600px;
+    font-size: 18px;
+    padding: 40px;
+
+}
+.wenzi h3{
+    margin: 20px;
+
+}
+.wenzi p{
+    text-indent: 2rem;
+    line-height: 30px;
+}
+.wenzi-right{
+    float: right;
+    width: 900px;
+    height: 500px;
+    font-size: 20px;
+    padding: 40px;
+
+    /* background-image: url(../images/jrsy-2.jpg); */
+    
+}
+
+.footer{
+    color:white;
+    width: 1480px;
+    height: 60px;
+    line-height: 60px;
+    text-align: center;
+    position: fixed;
+    bottom: 40px;
+    margin: 0 auto;
+    background-color: #134373;
+    
+
+}
+
+
